@@ -29,3 +29,6 @@ coverage/
 # Ignore Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
+
+# Ignore the actual x-rays for faster cloning
+chest_xray/*
